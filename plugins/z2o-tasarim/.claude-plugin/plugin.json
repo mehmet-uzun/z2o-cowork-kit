@@ -1,0 +1,15 @@
+{
+  "name": "z2o-tasarim",
+  "version": "1.0.0",
+  "description": "Tasarım: UI UX Pro Max (aranabilir stil, renk, tipografi ve UX verisi, HIG ve erişilebilirlik), tasarım sistemi, görsel kimlik ve logo, belge diyagramları.",
+  "author": {
+    "name": "Zero to One Contributors"
+  },
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "design-system"
+  ],
+  "license": "Apache-2.0"
+}

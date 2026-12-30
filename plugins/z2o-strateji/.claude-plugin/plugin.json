@@ -1,0 +1,19 @@
+{
+  "name": "z2o-strateji",
+  "version": "1.0.0",
+  "description": "Strateji, ürün ve finans: yatırımcı ve kurul sunumu, data room ve due diligence, finansal model, SaaS metrikleri, senaryo analizi, rekabet ve haftalık pazar nöbeti, yönetim danışmanı (C-suite) ve kırmızı takım ajanı, ürün yönetimi, yapay zekâ ajanı tasarımı, hibe başvurusu, hibe hattı ve hibe radarı, veri analizi.",
+  "author": {
+    "name": "Zero to One Contributors"
+  },
+  "keywords": [
+    "strategy",
+    "finance",
+    "board",
+    "investor",
+    "competitive-intel",
+    "grants",
+    "agents",
+    "commands"
+  ],
+  "license": "Apache-2.0"
+}

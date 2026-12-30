@@ -1,0 +1,19 @@
+{
+  "name": "z2o-pazarlama",
+  "version": "1.0.0",
+  "description": "Pazarlama: strateji, konumlandırma ve PR, metin, ASO (Apple Ads, red ve puan), uygulama dönüşümü ve abonelik, sayfa CRO, fiyatlama, e-posta, reklam, SEO (trafik düşüşü teşhisi), sosyal medya ve LinkedIn (Postiz), görsel ve video (Higgsfield), büyüme deneyleri, içerik üretimi ve müşteri kanıtı, haftalık içerik motoru, büyüme raporu.",
+  "author": {
+    "name": "Zero to One Contributors"
+  },
+  "keywords": [
+    "marketing",
+    "aso",
+    "ads",
+    "seo",
+    "social",
+    "growth",
+    "linkedin",
+    "commands"
+  ],
+  "license": "Apache-2.0"
+}

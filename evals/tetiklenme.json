@@ -1,0 +1,990 @@
+{
+ "_not": "Türkçe tetikleyici vakaları (0.2.0; 0.3.0 ile 18 vaka eklendi: reklam-iddialari, board-deck data room ve due diligence, teslim-kontrolu, hibe pazar büyüklüğü; 0.4.0 ile 25 vaka eklendi: 8 komut ve yeni referanslar, komut ile skill arasındaki sınır vakaları; 0.7.0 ile 20 vaka eklendi: efor-kapsam, ajan-tasarimi, teknik-dokuman ve yeni referanslar; 0.8.0 ile 20 vaka eklendi: 11 yeni referans ve tutorial türü). Her istek için beklenen tek skill ya da komut. Sınır vakaları yakın skill'ler arasındaki ayrımı sınar (marka-sesi ve humanizer, board-deck ve yonetim-danismani, seo ve icerik-uretimi, hibe-basvurusu ve hibe-hatti, competitive-intel ve pazar-nobeti gibi). Claude Code'da `claude plugin eval` ile ya da skill ve komut listesiyle bir alt ajana seçim yaptırılarak çalıştırılır. `alternatif` alanı, iki seçeneğin de doğru sayıldığı belirsiz vakaları gösterir.",
+ "vakalar": [
+  {
+   "beklenen_skill": "z2o-core:marka-sesi",
+   "istek": "MathHop okul broşürü metnini marka sesine uygun yaz",
+   "alternatif": [
+    "z2o-pazarlama:copywriting"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-core:marka-sesi",
+   "istek": "Yatırımcı sunumundaki metinleri VentureCo diline çevir"
+  },
+  {
+   "beklenen_skill": "z2o-core:teslim-kontrolu",
+   "istek": "Bu teklifin son kontrolünü yap, müşteriye gidecek"
+  },
+  {
+   "beklenen_skill": "z2o-core:teslim-kontrolu",
+   "istek": "Raporu göndermeden önce yer tutucu ve uzun tire var mı bak"
+  },
+  {
+   "beklenen_skill": "z2o-core:humanizer",
+   "istek": "Bu LinkedIn yazısı robotik geliyor, insanileştir"
+  },
+  {
+   "beklenen_skill": "z2o-core:humanizer",
+   "istek": "Bu metin yapay zeka yazmış gibi duruyor, düzelt"
+  },
+  {
+   "beklenen_skill": "z2o-core:memory-graph-kayit",
+   "istek": "Bugünkü kararları memory-graph'e işle"
+  },
+  {
+   "beklenen_skill": "z2o-core:memory-graph-kayit",
+   "istek": "Bu oturumu kaydet"
+  },
+  {
+   "beklenen_skill": "z2o-core:memory-graph-lint",
+   "istek": "memory-graph'ı kontrol et"
+  },
+  {
+   "beklenen_skill": "z2o-core:memory-graph-lint",
+   "istek": "Hafızada kırık bağlantı ya da eski ad var mı"
+  },
+  {
+   "beklenen_skill": "z2o-core:sistem-denetimi",
+   "istek": "Aylık sistem denetimini çalıştır"
+  },
+  {
+   "beklenen_skill": "z2o-core:sistem-denetimi",
+   "istek": "Plugin'ler ve bağlayıcılar beklendiği gibi mi, kontrol et"
+  },
+  {
+   "beklenen_skill": "z2o-core:katalog-tazeleme",
+   "istek": "Katalogda güncellenen repolar var mı"
+  },
+  {
+   "beklenen_skill": "z2o-core:katalog-tazeleme",
+   "istek": "Kitteki kaynak repoların yeni sürümü çıktı mı"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:marketing-strategy",
+   "istek": "SleepSpark için 90 günlük büyüme planı çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:marketing-strategy",
+   "istek": "ArenaPlay için konumlandırma ve lansman planı"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:copywriting",
+   "istek": "EventFlow ana sayfa başlığı için 5 seçenek öner"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:copywriting",
+   "istek": "Bu açılış sayfası metnini daha net yaz"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:aso",
+   "istek": "FlowYoga'nin App Store sayfasını denetle"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:aso",
+   "istek": "SleepSpark için anahtar kelime ve alt başlık öner"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-deneyleri",
+   "istek": "SleepSpark paywall'u için A/B testi tasarla"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:app-conversion",
+   "istek": "FlowYoga'de denemeden ücretliye geçiş düşük, onboarding'i incele"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:page-cro",
+   "istek": "DermSense demo talep sayfası neden dönüşmüyor"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:page-cro",
+   "istek": "Kayıt formunda terk oranı yüksek, ne değiştirelim"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:pricing",
+   "istek": "LumenCare paketlerini yeniden fiyatla"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:pricing",
+   "istek": "Yıllık abonelik fiyatını artırmalı mıyız"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:email-sequence",
+   "istek": "MathHop okul deneme süreci için 5 e-postalık dizi yaz"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:email-sequence",
+   "istek": "Deneme süresi biten kullanıcılara geri kazanım e-postaları"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:paid-ads",
+   "istek": "Geçen haftanın reklam performansını çıkar ve öneri ver"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:paid-ads",
+   "istek": "Apple Search Ads kampanyalarını denetle"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:seo",
+   "istek": "DermSense sitesinin SEO denetimini yap"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:seo",
+   "istek": "Sitemiz yapay zeka aramalarında görünmüyor, ne yapmalı"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:gorsel-video-uretimi",
+   "istek": "FlowYoga için 2 Reels kreatifi üret"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:gorsel-video-uretimi",
+   "istek": "DermSense için reklam görseli oluştur"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:sosyal-medya",
+   "istek": "Önümüzdeki hafta için LinkedIn içerik takvimi hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:sosyal-medya",
+   "istek": "Bu duyuru için Instagram ve LinkedIn gönderisi hazırla, Postiz'e taslak at"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-raporu",
+   "istek": "Geçen haftanın büyüme raporunu hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-raporu",
+   "istek": "Bu ayın performans özetini çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:board-deck",
+   "istek": "RetailAI için yatırımcı güncellemesi sunumu hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:board-deck",
+   "istek": "Yönetim kurulu toplantısı için çeyrek sunumu"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:financial-model",
+   "istek": "FlowYoga Series A için 3 yıllık model kur"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:financial-model",
+   "istek": "Nakit pistimizi ve işe alım planını modelle"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:saas-metrics",
+   "istek": "EventFlow'un SaaS metriklerini hesapla"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:saas-metrics",
+   "istek": "Churn ve LTV/CAC oranımız sağlıklı mı"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:scenario-planning",
+   "istek": "Ana müşteri 6 ay gecikirse nakit senaryosu"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:scenario-planning",
+   "istek": "Büyük müşteri kaybı ve fon gecikmesi birlikte olursa ne olur"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:competitive-intel",
+   "istek": "DermSense rakiplerini karşılaştır"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:competitive-intel",
+   "istek": "Rakip için satış battlecard'ı hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-tasarim:ui-ux-pro-max",
+   "istek": "FlowYoga onboarding ekranlarını UX açısından incele"
+  },
+  {
+   "beklenen_skill": "z2o-tasarim:ui-ux-pro-max",
+   "istek": "Landing sayfası için renk paleti ve font eşleşmesi öner"
+  },
+  {
+   "beklenen_skill": "z2o-tasarim:design-system",
+   "istek": "EventFlow için tasarım sistemi çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-tasarim:design-system",
+   "istek": "Bileşen kütüphanesi ve design token'ları tanımla"
+  },
+  {
+   "beklenen_skill": "z2o-satis:proposal",
+   "istek": "Bir kozmetik markası için DermSense teklifi yaz"
+  },
+  {
+   "beklenen_skill": "z2o-satis:proposal",
+   "istek": "Bu RFP için teklif yapısını ve kazanma temalarını çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-satis:discovery-call",
+   "istek": "Yarınki AVM görüşmesi için hazırlık yap"
+  },
+  {
+   "beklenen_skill": "z2o-satis:discovery-call",
+   "istek": "Müşteri görüşmesinde soracağım soruları hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-satis:deal-strategy",
+   "istek": "Büyük QSR zinciri fırsatını MEDDPICC ile değerlendir"
+  },
+  {
+   "beklenen_skill": "z2o-satis:deal-strategy",
+   "istek": "Bu fırsat neden ilerlemiyor, müzakereye nasıl hazırlanalım"
+  },
+  {
+   "beklenen_skill": "z2o-satis:cold-outreach",
+   "istek": "Gelinlik butiklerine EventFlow için soğuk e-posta yaz"
+  },
+  {
+   "beklenen_skill": "z2o-satis:cold-outreach",
+   "istek": "Okul müdürlerine LinkedIn mesajı ve takip dizisi yaz"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:kvkk-gdpr",
+   "istek": "MathHop için KVKK aydınlatma metni hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:kvkk-gdpr",
+   "istek": "Yurt dışındaki bulut servisine veri aktarımı için KVKK'da ne gerekiyor"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:eu-ai-act",
+   "istek": "RetailAI'nın AI Act risk sınıfını belirle"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:eu-ai-act",
+   "istek": "Çocuklara yönelik eğitim uygulamamız AI Act'te yüksek riskli mi"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:iso27001",
+   "istek": "ISO 27001 hazırlık durumunu çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:iso27001",
+   "istek": "Bilgi güvenliği risk değerlendirmesi hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:soc2",
+   "istek": "EventFlow için SOC 2 açık analizi yap"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:soc2",
+   "istek": "Kurumsal müşteri SOC 2 soruyor, nereden başlayalım"
+  },
+  {
+   "beklenen_skill": "z2o-core:arastirma",
+   "istek": "Yarın görüşeceğim yatırım fonu hakkında görüşme öncesi dosya hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-core:arastirma",
+   "istek": "Edge AI kameralarda kişi sayımı için patent taraması yap"
+  },
+  {
+   "beklenen_skill": "z2o-core:arastirma",
+   "istek": "Geçen ay ChainGroupA ile e-postalarda hangi fiyatı konuşmuştuk, bul"
+  },
+  {
+   "beklenen_skill": "z2o-core:arastirma",
+   "istek": "Türkiye'de hızlı servis restoran pazarının büyüklüğünü kaynaklı çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-core:arastirma",
+   "istek": "Reddit ve Hacker News'te yapay zekâ cilt analizi uygulamaları hakkında son konuşmalar ne"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-deneyleri",
+   "istek": "Paywall A/B testinin sonucu istatistiksel olarak anlamlı mı"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-deneyleri",
+   "istek": "FlowYoga için arkadaşını davet et programı kur"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-deneyleri",
+   "istek": "Abonelik iptal akışına kurtarma teklifi ekleyelim"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-deneyleri",
+   "istek": "DermSense sitesi için ücretsiz cilt tipi testi aracı fikrini değerlendir"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:icerik-uretimi",
+   "istek": "DermSense müşterisi için vaka çalışması yaz"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:icerik-uretimi",
+   "istek": "EventFlow blogu için gelin prova süresini kısaltma üzerine makale yaz"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:icerik-uretimi",
+   "istek": "VentureCo'nin aylık e-bültenini yaz"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:icerik-uretimi",
+   "istek": "YouTube için 8 dakikalık MathHop tanıtım videosu senaryosu yaz"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:yonetim-danismani",
+   "istek": "RetailAI için yatırım mı alalım yoksa giderleri mi kısalım, danışman gözüyle değerlendir"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:yonetim-danismani",
+   "istek": "EdgeGuard planının ön-otopsisini yap, nerede batarız"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:yonetim-danismani",
+   "istek": "Ekip için OKR ve haftalık toplantı ritmi kur"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:yonetim-danismani",
+   "istek": "Modeli API ile mi kullanalım kendi sunucumuzda mı çalıştıralım, maliyet ve risk açısından karar ver"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:urun-yonetimi",
+   "istek": "MathHop'in yeni seviye sistemi için PRD yaz"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:urun-yonetimi",
+   "istek": "Ürün yol haritasını Now, Next, Later olarak güncelle"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:urun-yonetimi",
+   "istek": "Özellik listesini RICE ile önceliklendir"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:urun-yonetimi",
+   "istek": "Kullanıcı görüşmelerinin notlarını temalara ayır"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:hibe-basvurusu",
+   "istek": "KidMove için TÜBİTAK 1507 başvurusu hazırlayalım"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:hibe-basvurusu",
+   "istek": "EIC Accelerator kısa başvurusu için hazırlık planı çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:hibe-basvurusu",
+   "istek": "Horizon Europe teklifimiz hangi kriterlerle puanlanır, taslağı ona göre kur"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:veri-analizi",
+   "istek": "Bu CSV'deki mağaza ziyaret verisini analiz et"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:veri-analizi",
+   "istek": "Pilot mağazalarla kontrol mağazalarının satışını karşılaştır"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:veri-analizi",
+   "istek": "Bu Excel'den KPI dashboard'u çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-tasarim:gorsel-kimlik",
+   "istek": "EdgeGuard için logo konseptleri ve marka kiti hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-tasarim:gorsel-kimlik",
+   "istek": "FlowYoga için LinkedIn ve YouTube kapak görselleri tasarla"
+  },
+  {
+   "beklenen_skill": "z2o-tasarim:diyagram",
+   "istek": "Hibe başvurusu için iş paketi Gantt şeması çiz"
+  },
+  {
+   "beklenen_skill": "z2o-tasarim:diyagram",
+   "istek": "RetailAI teklifine koymak için sistem mimarisi diyagramı hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:sozlesme-hukuk",
+   "istek": "Müşterinin gönderdiği gizlilik sözleşmesini incele, imzalayabilir miyiz"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:sozlesme-hukuk",
+   "istek": "Tedarikçi sözleşmesindeki riskli maddeleri çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:sozlesme-hukuk",
+   "istek": "Kozmela ile imzalı NDA'mız var mı, Drive'da kontrol et"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:operasyon",
+   "istek": "Üç kamera tedarikçisini maliyet ve riskle karşılaştır"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:operasyon",
+   "istek": "Mağaza kurulum süreci için SOP yaz"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:operasyon",
+   "istek": "Müşteriye teslimat gecikmesi için yanıt taslağı hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:operasyon",
+   "istek": "Bu haftanın proje durum raporunu hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:insan-kaynaklari",
+   "istek": "Bilgisayarlı görü mühendisi için iş ilanı ve mülakat planı hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:insan-kaynaklari",
+   "istek": "Yeni başlayan geliştirici için ilk 90 gün planı yap"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:insan-kaynaklari",
+   "istek": "Yıl sonu performans değerlendirme formu hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:verimlilik",
+   "istek": "Gelen kutumu tara, cevap bekleyenleri çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:verimlilik",
+   "istek": "Bu toplantı dökümünden kararları ve aksiyonları çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:verimlilik",
+   "istek": "Haftalık gözden geçirmemi yapalım"
+  },
+  {
+   "beklenen_skill": "z2o-core:marka-sesi",
+   "istek": "Bu metni DermSense marka sesine uygun hale getir"
+  },
+  {
+   "beklenen_skill": "z2o-core:humanizer",
+   "istek": "Bu yatırımcı e-postası yapay zekâ yazmış gibi duruyor, düzelt"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:board-deck",
+   "istek": "RetailAI yatırımcı güncellemesi sunumunu hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:scenario-planning",
+   "istek": "Satışlar yüzde 30 düşer ve tahsilat iki ay gecikirse nakit ne olur"
+  },
+  {
+   "beklenen_skill": "z2o-strateji:competitive-intel",
+   "istek": "DermSense'in üç rakibini fiyat ve özellikle karşılaştır"
+  },
+  {
+   "beklenen_skill": "z2o-satis:proposal",
+   "istek": "Bu şartnameye uygunluk matrisiyle teklif hazırla"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:sosyal-medya",
+   "istek": "Bu makaleden 3 LinkedIn postu çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:seo",
+   "istek": "EventFlow blogu için SEO içerik brifi çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:copywriting",
+   "istek": "Uygulamadaki hata ve boş ekran mesajlarını yeniden yaz"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:app-conversion",
+   "istek": "SleepSpark paywall ekranını iyileştir"
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:gorsel-video-uretimi",
+   "istek": "FlowYoga için Instagram reklam görseli üret"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:reklam-iddialari",
+   "istek": "DermSense landing sayfasındaki 'cildini %98 doğrulukla analiz eder' iddiasını yayından önce kontrol et",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-uyum:reklam-iddialari",
+   "istek": "FlowYoga reklamında 'stresi azaltır, uykuyu düzeltir' diyebilir miyiz?",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-uyum:reklam-iddialari",
+   "istek": "MathHop Instagram reklamındaki '30+ hakemli çalışma' ifadesi sorun olur mu?",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-uyum:reklam-iddialari",
+   "istek": "Influencer'a ücretsiz ürün gönderdik, paylaşım metninde reklam etiketi gerekir mi, kontrol et",
+   "alternatif": [
+    "z2o-pazarlama:sosyal-medya"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-uyum:reklam-iddialari",
+   "istek": "EventFlow broşüründe rakip yazılımla karşılaştırma yapacağız, iddialar hukuken sorun çıkarır mı?",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-uyum:reklam-iddialari",
+   "istek": "Bu App Store açıklamasındaki iddiaları Reklam Kurulu açısından tara",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:copywriting",
+   "istek": "DermSense için yeni landing sayfası başlığı ve CTA yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:paid-ads",
+   "istek": "FlowYoga için Meta reklam kampanyası kurgusu çıkar",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:board-deck",
+   "istek": "RetailAI yatırımcısı için data room klasör yapısını hazırla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:board-deck",
+   "istek": "Yatırımcı due diligence soru listesi gönderdi, cevap hazırlığını planla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:board-deck",
+   "istek": "Pitch deck'imizi yatırımcıya göndermeden önce incele ve puanla",
+   "alternatif": [
+    "z2o-strateji:yonetim-danismani"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-strateji:board-deck",
+   "istek": "Bu çeyreğin yatırımcı güncellemesi e-postasını yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:financial-model",
+   "istek": "Yeni tur sonrası cap table ve seyrelme hesabını yap",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-core:teslim-kontrolu",
+   "istek": "Bu teklif dosyasını müşteriye göndermeden önce son kontrolden geçir",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:hibe-basvurusu",
+   "istek": "EIC başvurusunu göndermeden önce bağımsız hakem gözüyle incelet",
+   "alternatif": [
+    "z2o-core:teslim-kontrolu"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-strateji:hibe-basvurusu",
+   "istek": "EIC başvurusu için TAM SAM SOM hesabını çıkar",
+   "alternatif": [
+    "z2o-core:arastirma"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-core:humanizer",
+   "istek": "Bu TÜBİTAK proje özetini yapay zeka kokmayacak şekilde düzelt",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-uyum:sozlesme-hukuk",
+   "istek": "Kozmela ile imzalayacağımız NDA'yı incele",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "/z2o-strateji:hibe-hatti",
+   "istek": "Bu EIC çağrısı için başvuruyu baştan sona hazırla, gönderime hazır .docx ve .pdf olsun",
+   "alternatif": [
+    "z2o-strateji:hibe-basvurusu"
+   ]
+  },
+  {
+   "beklenen_skill": "/z2o-strateji:hibe-radari",
+   "istek": "Bu hafta açılan ya da kapanmak üzere olan hibe çağrılarını tara",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "/z2o-strateji:pazar-nobeti",
+   "istek": "Rakiplerde bu hafta neler değişti, izleme listesine göre kontrol et",
+   "alternatif": [
+    "z2o-strateji:competitive-intel"
+   ]
+  },
+  {
+   "beklenen_skill": "/z2o-operasyon:toplanti-pilotu",
+   "istek": "Bugünkü dış toplantılarım için brif hazırla",
+   "alternatif": [
+    "z2o-satis:discovery-call",
+    "z2o-operasyon:verimlilik"
+   ]
+  },
+  {
+   "beklenen_skill": "/z2o-operasyon:toplanti-pilotu",
+   "istek": "Kozmela toplantısı bitti, notlarım ekte; takip e-postasını ve aksiyonları hazırla",
+   "alternatif": [
+    "z2o-satis:discovery-call",
+    "z2o-operasyon:verimlilik"
+   ]
+  },
+  {
+   "beklenen_skill": "/z2o-operasyon:ajan-masasi",
+   "istek": "Asana'daki Z2O Agent Desk görevlerini işle",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "/z2o-core:wiki-besle",
+   "istek": "raw klasörüne attığım dosyaları memory-graph'a işle",
+   "alternatif": [
+    "z2o-core:memory-graph-kayit"
+   ]
+  },
+  {
+   "beklenen_skill": "/z2o-core:haftalik-retro",
+   "istek": "Bu hafta sana tekrar tekrar düzelttirdiğim şeyleri çıkar, kural önerisi yap",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "/z2o-pazarlama:icerik-motoru",
+   "istek": "Bu haftanın tüm marka gönderilerini plana göre hazırla, Postiz'e taslak at",
+   "alternatif": [
+    "z2o-pazarlama:sosyal-medya"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-uyum:kvkk-gdpr",
+   "istek": "Yeni AI tedarikçisinin veri işleme sözleşmesini (DPA) KVKK açısından incele",
+   "alternatif": [
+    "z2o-uyum:sozlesme-hukuk"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-uyum:kvkk-gdpr",
+   "istek": "MathHop'e eklenecek ses kaydı özelliği için hızlı bir gizlilik etki değerlendirmesi yap",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-uyum:eu-ai-act",
+   "istek": "Ekibin müşteri verisini bir yapay zekâ aracıyla işlemesi AI Act açısından sorun mu, kullanım triyajı yap",
+   "alternatif": [
+    "z2o-uyum:kvkk-gdpr"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-uyum:sozlesme-hukuk",
+   "istek": "Karşı tarafın gönderdiği gizlilik sözleşmesinde cezai şart var, imzalayabilir miyiz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:aso",
+   "istek": "Apple FlowYoga güncellemesini reddetti, App Review'a yanıt hazırla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:aso",
+   "istek": "SleepSpark için Apple Ads kampanya yapısı ve özel ürün sayfaları kur",
+   "alternatif": [
+    "z2o-pazarlama:paid-ads"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:app-conversion",
+   "istek": "FlowYoga'de deneme sonrası ücretliye geçiş ve yenileme oranı düştü, abonelik akışını iyileştir",
+   "alternatif": [
+    "z2o-strateji:saas-metrics"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:seo",
+   "istek": "DermSense sitesinin Search Console'da organik trafiği düştü, nedenini bul",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:sosyal-medya",
+   "istek": "LinkedIn gönderilerimin analitiğini yorumla, hangi format işe yarıyor",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:yonetim-danismani",
+   "istek": "RetailAI lansmanı için pre-mortem yap, neler ters gidebilir",
+   "alternatif": [
+    "z2o-strateji:urun-yonetimi"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-strateji:urun-yonetimi",
+   "istek": "KidMove için fırsat çözüm ağacı ve varsayım haritası çıkar",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:yonetim-danismani",
+   "istek": "Yeni iş fikrimi YC tarzı sert sorularla sorgula",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:competitive-intel",
+   "istek": "DermSense için rakip battlecard hazırla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:hibe-basvurusu",
+   "istek": "TÜBİTAK 1507 bütçe kalemlerini planla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-satis:discovery-call",
+   "istek": "Yarın Kozmela ile ilk satış görüşmem var, keşif sorularını hazırla",
+   "alternatif": [
+    "/z2o-operasyon:toplanti-pilotu"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:sosyal-medya",
+   "istek": "FlowYoga için bir LinkedIn gönderisi yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-core:orkestra",
+   "istek": "Bu teklif paketini orkestra modunda hazırla: keşif, taslak ve denetimi ajanlara dağıt",
+   "alternatif": [
+    "z2o-satis:proposal"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-satis:efor-kapsam",
+   "istek": "Müşteri kamera tabanlı hasar tespiti istiyor, kaç adam-ay sürer, iş paketlerine böl",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-satis:efor-kapsam",
+   "istek": "Anlaştığımız işe iki ekran daha eklememizi istediler, bunun etkisini çıkar ve cevap taslağı yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-satis:efor-kapsam",
+   "istek": "Ekibin verdiği 18 adam-aylık tahmini denetle, unutulan iş var mı",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-satis:proposal",
+   "istek": "Efor tablomuz hazır, müşteriye gidecek teklifi yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:ajan-tasarimi",
+   "istek": "Mağazadaki müşteri destek ajanı hangi araçları kullansın, nerede insana sorsun, tasarla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:ajan-tasarimi",
+   "istek": "Bu yapay zekâ ajanının tasarımını denetle, para harcayıp döngüye girebilir mi",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:ajan-tasarimi",
+   "istek": "Güzellik danışmanı ajanı için 20 vakalık test seti hazırla",
+   "alternatif": [
+    "z2o-strateji:urun-yonetimi"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:operasyon",
+   "istek": "Fatura girişini otomatikleştirmeye değer mi, değerlendir",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:teknik-dokuman",
+   "istek": "Pilot teslimi için müşteriyle imzalayacağımız kabul testi planını hazırla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:teknik-dokuman",
+   "istek": "Entegratör firmaya API entegrasyon kılavuzu yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:teknik-dokuman",
+   "istek": "Bu değişiklik listesinden müşteriye gidecek sürüm notunu çıkar",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:operasyon",
+   "istek": "Uygulama bir saattir açılmıyor, müşterilere ne diyelim ve sırayla ne yapalım",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:operasyon",
+   "istek": "Tedarikçiyle çalışma sürecimizi SOP olarak yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:icerik-uretimi",
+   "istek": "Pilotu biten müşteriden yorum almak için görüşme soruları ve izin metni hazırla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:icerik-uretimi",
+   "istek": "Elimizdeki müşteri referanslarını denetle, hangi kanıt eksik",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-uyum:reklam-iddialari",
+   "istek": "Müşteri yorumunu reklamda kullanacağız, iddia açısından sorun var mı",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-satis:cold-outreach",
+   "istek": "LinkedIn gönderime yorum yapan kişiye satış yapmadan yazacağım ilk mesajı hazırla",
+   "alternatif": [
+    "z2o-pazarlama:sosyal-medya"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:email-sequence",
+   "istek": "Yeni plan 15 Ocak'ta açılıp 22 Ocak'ta kapanıyor, lansman e-postalarını yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:verimlilik",
+   "istek": "Bu notları başka bir yapay zekâ aracına vereceğim tek sayfalık bağlam paketine çevir",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:urun-yonetimi",
+   "istek": "Bu özellik spec'indeki uç durumları ve belirsiz kuralları bul",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:marketing-strategy",
+   "istek": "Kasım webinarının 45 dakikalık akışını, geçiş metnini ve hatırlatma e-postalarını yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:marketing-strategy",
+   "istek": "Webinar sonunda gelebilecek en zor 15 soruya kısa cevap hazırla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:marketing-strategy",
+   "istek": "Beni soru sorarak konuştur, kurucu hikâyemi 200 kelimede çıkar",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:marketing-strategy",
+   "istek": "Bu ürün kimin için değil, satış sayfasına koyacak netlikte yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:paid-ads",
+   "istek": "YouTube için 30 saniyelik atlanabilir reklam senaryosu yaz, süreleri işaretle",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:paid-ads",
+   "istek": "Sayfamızı gezip çıkanlara üç farklı itirazı karşılayan reklam metni hazırla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:sosyal-medya",
+   "istek": "Geçen ay yaptığımız pahalı hatadan LinkedIn gönderisi çıkar",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:sosyal-medya",
+   "istek": "Bitirdiğimiz projeden on içerik fikri çıkar, emeğe göre sırala",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-deneyleri",
+   "istek": "Butikler için on soruluk puan kartı hazırla, her bandın anlamını ve sonraki adımını yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:buyume-deneyleri",
+   "istek": "İndirilecek kontrol listesinin kayıt ve teşekkür sayfası metnini yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:icerik-uretimi",
+   "istek": "Bu podcast dökümünden üç klip seç, başlangıç bitişini ve başlığını ver",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-pazarlama:icerik-uretimi",
+   "istek": "YouTube videom için birbirini tekrar etmeyen on başlık ve kapak yazısı öner",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:urun-yonetimi",
+   "istek": "Bu fikri en küçük MVP'ye indir, neyi yapmayacağımızı da yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:urun-yonetimi",
+   "istek": "Kod yazmadan önce yedi günde fikri nasıl doğrularız, gün gün planla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-strateji:veri-analizi",
+   "istek": "KPI'larımızı tanımla: formül, kaynak, sahip ve kötü çıkarsa ne yapacağımız",
+   "alternatif": [
+    "z2o-strateji:urun-yonetimi"
+   ]
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:verimlilik",
+   "istek": "Haftamın saatlerini çıkardım, hangisini otomasyona ya da başkasına devredeyim",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:verimlilik",
+   "istek": "Bu prompt tutarsız sonuç veriyor, amacını bozmadan düzelt",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:insan-kaynaklari",
+   "istek": "Görüntü işleme mühendisi adayına üç saatlik ödev ve değerlendirme tablosu hazırla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:insan-kaynaklari",
+   "istek": "Benimle deneme mülakatı yap, soruları tek tek sor, sonunda puanla",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-operasyon:teknik-dokuman",
+   "istek": "Entegratörün sıfırdan çalışan sonuca ulaşacağı adım adım eğitim dokümanı yaz",
+   "alternatif": []
+  },
+  {
+   "beklenen_skill": "z2o-core:z2o-setup",
+   "istek": "Bu Cowork kitini benim B2B SaaS işime göre kişiselleştir ve sadece gerekli pluginleri paketle"
+  },
+  {
+   "beklenen_skill": "z2o-core:z2o-setup",
+   "istek": "İşimize yeni Instagram Reels kanalı eklendi, kurulumu evrimleştir ve olmazsa olmazları kontrol et"
+  },
+  {
+   "beklenen_skill": "/z2o-core:kurulum-rehberi",
+   "istek": "Kurulum rehberini başlat, hangi pluginleri ve Claude model katmanını açmalıyım"
+  },
+  {
+   "beklenen_skill": "/z2o-core:kurulum-rehberi",
+   "istek": "/z2o-core:kurulum-rehberi must-haves çalıştır"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:sektorel-regule-uyum",
+   "istek": "Cilt analizi yapan ürünümüz EU MDR 2017/745 kapsamına girer mi, ISO 13485 için ne gerekir"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:sektorel-regule-uyum",
+   "istek": "Çocuklara yönelik eğitim uygulamamız için COPPA, GDPR-K ve ebeveyn kapısı kontrol listesi çıkar"
+  },
+  {
+   "beklenen_skill": "z2o-uyum:sektorel-regule-uyum",
+   "istek": "E-ticaret sitemizdeki indirim kampanyası TR 6502 ve AB Omnibus 30 gün kuralına uyuyor mu"
+  }
+ ]
+}

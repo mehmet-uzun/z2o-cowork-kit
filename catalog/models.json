@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-30",
+  "platform": "claude-cowork",
+  "active_preset": "claude-balanced",
+  "roles": {
+    "orchestrator": {
+      "tier": "opus",
+      "model": "claude-opus-4-6",
+      "purpose": "Main Cowork planning, trade-off decisions, final approval questions, and final synthesis."
+    },
+    "scout": {
+      "tier": "haiku",
+      "model": "claude-haiku-4-5",
+      "purpose": "Read-only discovery across workspace files, memory-graph, and web sources."
+    },
+    "executor": {
+      "tier": "sonnet",
+      "model": "claude-sonnet-4-6",
+      "purpose": "Focused work-package drafting, formatting, file conversion, tables, and scripts."
+    },
+    "reviewer": {
+      "tier": "opus",
+      "model": "claude-opus-4-6",
+      "purpose": "Independent read-only QA (kalite-denetcisi) and Cross-Eye reviewers (hakem-*)."
+    },
+    "red_team": {
+      "tier": "opus",
+      "model": "claude-opus-4-6",
+      "purpose": "Adversarial pre-mortem and plan attack (z2o-strateji:kirmizi-takim)."
+    }
+  },
+  "presets": {
+    "claude-balanced": {
+      "description": "Default Cowork orchestra: Opus for orchestration & independent review, Sonnet for drafting/execution, Haiku for read-only scouting.",
+      "roles": {
+        "orchestrator": {"tier": "opus", "model": "claude-opus-4-6"},
+        "scout": {"tier": "haiku", "model": "claude-haiku-4-5"},
+        "executor": {"tier": "sonnet", "model": "claude-sonnet-4-6"},
+        "reviewer": {"tier": "opus", "model": "claude-opus-4-6"},
+        "red_team": {"tier": "opus", "model": "claude-opus-4-6"}
+      }
+    },
+    "claude-max-quality": {
+      "description": "High-stakes grant, board deck, or regulated submission: Opus across orchestration, execution, review, and red-team; Sonnet for scouting.",
+      "roles": {
+        "orchestrator": {"tier": "opus", "model": "claude-opus-4-6"},
+        "scout": {"tier": "sonnet", "model": "claude-sonnet-4-6"},
+        "executor": {"tier": "opus", "model": "claude-opus-4-6"},
+        "reviewer": {"tier": "opus", "model": "claude-opus-4-6"},
+        "red_team": {"tier": "opus", "model": "claude-opus-4-6"}
+      }
+    },
+    "claude-lean": {
+      "description": "Token-frugal daily Cowork cadence: Sonnet for orchestration/execution/review, Haiku for scouting, Opus reserved for red-team.",
+      "roles": {
+        "orchestrator": {"tier": "sonnet", "model": "claude-sonnet-4-6"},
+        "scout": {"tier": "haiku", "model": "claude-haiku-4-5"},
+        "executor": {"tier": "sonnet", "model": "claude-sonnet-4-6"},
+        "reviewer": {"tier": "sonnet", "model": "claude-sonnet-4-6"},
+        "red_team": {"tier": "opus", "model": "claude-opus-4-6"}
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "z2o-cowork-kit",
+  "owner": {
+    "name": "Mehmet Uzun and Zero to One Contributors"
+  },
+  "metadata": {
+    "description": "Zero-to-One Cowork Kit (Z2O): dynamic Claude Cowork & Claude Desktop plugin operating system for 0-to-1 founders, marketing, strategy, design, sales, compliance, and operations.",
+    "license": "Apache-2.0",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "z2o-core",
+      "source": "./plugins/z2o-core",
+      "description": "Zero-to-One Cowork core OS: dynamic setup & transitions (z2o-setup), multi-tier Claude orchestra, brand voice templates, pre-delivery QA & Cross-Eye review, bilingual humanizer, cited research, portable memory-graph, setup audit, and catalog refresh.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "z2o-pazarlama",
+      "source": "./plugins/z2o-pazarlama",
+      "description": "Marketing & growth: strategy, positioning, PR, copywriting, ASO, mobile onboarding & paywalls, web CRO, pricing, email lifecycles, paid ads, SEO & AI search (GEO), social media (Postiz drafts), visual & short-form Reels video, experiments, long-form content, and growth reporting.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "z2o-strateji",
+      "source": "./plugins/z2o-strateji",
+      "description": "Strategy, product & finance: investor and board decks, data room & due diligence, financial models, SaaS metrics, scenario planning, competitive intel & market watch, C-suite advisory & 0-to-1 survival gates, product management, AI agent design, grant applications, and data analysis.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "z2o-tasarim",
+      "source": "./plugins/z2o-tasarim",
+      "description": "Design: UI/UX Pro Max design intelligence (styles, palettes, typography, iOS HIG, accessibility), design systems & handoff, visual identity & brand kits, and document diagrams.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "z2o-satis",
+      "source": "./plugins/z2o-satis",
+      "description": "B2B sales: proposals & RFP/RFQ responses, effort estimation & hybrid hardware/SaaS pricing guardrails, discovery call prep & recap, deal strategy & partnerships, and cold outreach.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "z2o-uyum",
+      "source": "./plugins/z2o-uyum",
+      "description": "Compliance & legal readiness: KVKK & GDPR, EU AI Act & ISO 42001, ISO 27001, SOC 2, contracts & NDAs, TR/EU advertising claims review, and regulated verticals (MedTech MDR/ISO 13485, EdTech child privacy, e-commerce/marketplace). Not legal advice.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "z2o-operasyon",
+      "source": "./plugins/z2o-operasyon",
+      "description": "Operations, HR & productivity: supplier/procurement & hardware BOM/field ops, SOPs, incidents, customer technical documentation & acceptance tests, small-team HR, inbox/meetings, meeting pilot, and Asana agent desk.",
+      "version": "1.0.0"
+    }
+  ]
+}

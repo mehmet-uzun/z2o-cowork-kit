@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "journeys": {
+    "zero-to-one-validation": {
+      "title": "0-to-1 Idea Validation & Kill Gate",
+      "steps": [
+        {"skill": "z2o-strateji:yonetim-danismani", "ref": "references/z2o-faz-kapilari.md", "why": "Set F0 kill criteria and run founder interrogation before spending time or money."},
+        {"skill": "z2o-core:arastirma", "ref": "references/market-research.md", "why": "Validate TAM/SAM/SOM and primary evidence with citation ledger."},
+        {"skill": "z2o-strateji:competitive-intel", "ref": "references/product-teardown.md", "why": "Map real alternatives and pricing anchors."},
+        {"skill": "z2o-strateji:urun-yonetimi", "ref": "references/mvp-plani.md", "why": "Cut scope to a 7-day validation plan and sharp MVP spec."},
+        {"skill": "z2o-pazarlama:pricing", "ref": "references/offers.md", "why": "Define value metric, tiers, and offer before launch."},
+        {"skill": "z2o-core:memory-graph-kayit", "ref": null, "why": "Persist GO/RESHAPE/KILL decisions into .z2o-cowork/memory/."}
+      ]
+    },
+    "content-growth-flywheel": {
+      "title": "Content, Social, Reels & Growth Flywheel",
+      "steps": [
+        {"skill": "z2o-pazarlama:marketing-strategy", "ref": "references/content-strategy.md", "why": "Align positioning, ICP, topic clusters, and channel cadence."},
+        {"skill": "z2o-core:marka-sesi", "ref": null, "why": "Load core + product voice cards so tone stays consistent."},
+        {"skill": "z2o-pazarlama:sosyal-medya", "ref": "references/kurucu-gonderi-turleri.md", "why": "Draft platform-native LinkedIn, Instagram, TikTok, and X posts."},
+        {"skill": "z2o-pazarlama:gorsel-video-uretimi", "ref": "references/reels-kisa-video.md", "why": "Build Reels/short-form hooks, storyboards, and visual prompt packs."},
+        {"skill": "z2o-uyum:reklam-iddialari", "ref": "references/iddia-turleri.md", "why": "Audit every claim and visual under TR 6502 and EU UCPD before drafting."},
+        {"skill": "z2o-core:humanizer", "ref": null, "why": "Strip AI phrasing patterns in TR or EN without altering facts."},
+        {"skill": "z2o-pazarlama:buyume-raporu", "ref": null, "why": "Measure weekly KPI movement and feed lessons into next sprint."},
+        {"skill": "z2o-pazarlama:buyume-deneyleri", "ref": null, "why": "Turn bottlenecks into statistically sound A/B experiments."}
+      ]
+    },
+    "mobile-subscription-loop": {
+      "title": "Mobile App ASO, Paywall & Retention Loop",
+      "steps": [
+        {"skill": "z2o-pazarlama:aso", "ref": "references/arama-reklamlari-cpp.md", "why": "Optimize store metadata, keywords, screenshots, and Apple Ads CPPs."},
+        {"skill": "z2o-tasarim:ui-ux-pro-max", "ref": "references/apple-hig.md", "why": "Review onboarding and paywall UX against iOS HIG and WCAG AA."},
+        {"skill": "z2o-pazarlama:app-conversion", "ref": "references/abonelik.md", "why": "Optimize onboarding activation, paywalls, billing retry, and win-back."},
+        {"skill": "z2o-uyum:reklam-iddialari", "ref": null, "why": "Verify health, wellness, subscription price, and trial copy compliance."},
+        {"skill": "z2o-pazarlama:buyume-deneyleri", "ref": "references/significance.md", "why": "Size and read paywall/onboarding A/B experiments cleanly."},
+        {"skill": "z2o-strateji:saas-metrics", "ref": null, "why": "Track trial-to-paid, LTV/CAC, cohort retention, and payback."}
+      ]
+    },
+    "b2b-deal-to-delivery": {
+      "title": "B2B Outbound, Discovery, Proposal & Customer Handover",
+      "steps": [
+        {"skill": "z2o-satis:cold-outreach", "ref": "references/outbound-strategist.md", "why": "Build signal-based ICP lists and draft-only outreach sequences."},
+        {"skill": "z2o-satis:discovery-call", "ref": "references/call-prep.md", "why": "Prepare meeting briefs, discovery questions, and follow-up recaps."},
+        {"skill": "z2o-satis:efor-kapsam", "ref": "references/hibrit-donanim-saas-fiyatlama.md", "why": "Calculate 3-point PERT P80 effort, scope boundaries, and margin floors."},
+        {"skill": "z2o-satis:proposal", "ref": "references/rfp-responder.md", "why": "Draft compliance matrix, technical sections, and commercial proposal."},
+        {"skill": "z2o-uyum:sozlesme-hukuk", "ref": "references/nda-triyaj.md", "why": "Triage NDA/MSA clauses and data terms before signature."},
+        {"skill": "z2o-operasyon:teknik-dokuman", "ref": null, "why": "Prepare customer integration guide, acceptance test plan, and handover."},
+        {"skill": "z2o-core:teslim-kontrolu", "ref": "references/capraz-goz.md", "why": "Run --musteri QA script, kalite-denetcisi, and hakem-musteri Cross-Eye gate."}
+      ]
+    },
+    "grant-and-investor-pack": {
+      "title": "R&D Grant & Investor Fundraising Readiness",
+      "steps": [
+        {"skill": "z2o-core:arastirma", "ref": "references/kaynak-defteri.md", "why": "Build verified citation ledger for state-of-the-art, patents, and market size."},
+        {"skill": "z2o-strateji:financial-model", "ref": "references/cfo-advisor.md", "why": "Model burn, runway, grant budget, and unit economics in live .xlsx."},
+        {"skill": "z2o-strateji:hibe-basvurusu", "ref": "references/sahte-hakem.md", "why": "Draft grant sections and run mock referee audit before Cross-Eye review."},
+        {"skill": "z2o-strateji:board-deck", "ref": "references/data-room.md", "why": "Build investor deck, data room index, and due diligence Q&A."},
+        {"skill": "z2o-tasarim:diyagram", "ref": null, "why": "Produce clean Gantt and architecture SVG/PNG assets for .docx/.pptx."},
+        {"skill": "z2o-core:teslim-kontrolu", "ref": "references/capraz-goz.md", "why": "Freeze SHA-256 and pass hakem-hibe / hakem-yatirimci Cross-Eye review."}
+      ]
+    },
+    "regulated-ai-launch": {
+      "title": "Regulated AI / MedTech / EdTech Pre-Launch Gate",
+      "steps": [
+        {"skill": "z2o-strateji:ajan-tasarimi", "ref": null, "why": "Specify authority boundaries, human approvals, guardrails, and 20-case test set."},
+        {"skill": "z2o-uyum:eu-ai-act", "ref": "references/kullanim-triyaji.md", "why": "Classify AI risk tier, transparency duties, and ISO 42001 controls."},
+        {"skill": "z2o-uyum:kvkk-gdpr", "ref": "references/pia-kisayol.md", "why": "Run privacy impact triage, lawful basis, and DPA vendor review."},
+        {"skill": "z2o-uyum:sektorel-regule-uyum", "ref": null, "why": "Apply MDR/ISO 13485, COPPA/GDPR-K/AADC, or e-commerce 6502/Omnibus gates."},
+        {"skill": "z2o-uyum:reklam-iddialari", "ref": null, "why": "Ensure product and marketing claims never cross medical, child, or AI red lines."},
+        {"skill": "z2o-core:teslim-kontrolu", "ref": null, "why": "Run final pre-delivery QA and log open lawyer questions in chat."}
+      ]
+    },
+    "hardware-pilot-to-rollout": {
+      "title": "Hardware / Edge-AI BOM, Pilot & Field Rollout",
+      "steps": [
+        {"skill": "z2o-operasyon:operasyon", "ref": "references/donanim-bom-saha.md", "why": "Audit BOM unit cost, MOQ/lead times, site survey, and RMA warranty plan."},
+        {"skill": "z2o-satis:efor-kapsam", "ref": "references/hibrit-donanim-saas-fiyatlama.md", "why": "Separate hardware capex, site install effort, and recurring software margin."},
+        {"skill": "z2o-satis:proposal", "ref": "references/iot-fleet.md", "why": "Cover OTA updates, device telemetry, security questionnaire, and pilot scorecard."},
+        {"skill": "z2o-operasyon:teknik-dokuman", "ref": null, "why": "Write site integration guide and contractual acceptance test table."},
+        {"skill": "z2o-strateji:veri-analizi", "ref": "references/pilot-study-design.md", "why": "Measure pilot vs control impact with statistical rigor before rollout."}
+      ]
+    },
+    "web-seo-cro-engine": {
+      "title": "Web Landing, SEO/GEO & Conversion Optimization",
+      "steps": [
+        {"skill": "z2o-pazarlama:seo", "ref": "references/ai-seo.md", "why": "Audit technical SEO, topic clusters, schema, and AI search citation readiness."},
+        {"skill": "z2o-pazarlama:copywriting", "ref": null, "why": "Write clear value-prop headlines, proof blocks, and CTAs."},
+        {"skill": "z2o-tasarim:ui-ux-pro-max", "ref": "references/design-critique.md", "why": "Check visual hierarchy, accessibility, and finish gate."},
+        {"skill": "z2o-pazarlama:page-cro", "ref": "references/persona-walkthrough.md", "why": "Remove friction in forms, pricing tables, and demo flows."},
+        {"skill": "z2o-pazarlama:buyume-deneyleri", "ref": null, "why": "Validate winning changes with controlled A/B tests."}
+      ]
+    },
+    "founder-weekly-cadence": {
+      "title": "Founder Weekly Operating Rhythm & Memory Hygiene",
+      "steps": [
+        {"skill": "z2o-operasyon:verimlilik", "ref": "references/weekly-review.md", "why": "Run weekly review across calendar, inbox, tasks, and open loops."},
+        {"skill": "z2o-pazarlama:buyume-raporu", "ref": null, "why": "Review weekly marketing and product KPIs against targets."},
+        {"skill": "z2o-core:memory-graph-lint", "ref": null, "why": "Catch broken links, stale facts, and contradictions in .z2o-cowork/memory/."},
+        {"skill": "z2o-core:sistem-denetimi", "ref": null, "why": "Check plugin listing budget, connectors, and scheduled-task health."}
+      ]
+    }
+  },
+  "transitions": {
+    "z2o-core:z2o-setup": [
+      {"to": "z2o-strateji:yonetim-danismani", "when": "Starting a new 0-to-1 idea or setting F0 kill criteria"},
+      {"to": "z2o-pazarlama:marketing-strategy", "when": "Ready to align positioning, channels, and content flywheel"},
+      {"to": "z2o-core:marka-sesi", "when": "Drafting or updating core and product voice cards"}
+    ],
+    "z2o-core:arastirma": [
+      {"to": "z2o-strateji:competitive-intel", "when": "Deepening research into competitor teardowns and battlecards"},
+      {"to": "z2o-strateji:hibe-basvurusu", "when": "Moving state-of-the-art and market sizing into a grant application"},
+      {"to": "z2o-core:memory-graph-kayit", "when": "Recording validated findings and sources in workspace memory"}
+    ],
+    "z2o-core:marka-sesi": [
+      {"to": "z2o-pazarlama:copywriting", "when": "Writing landing pages, App Store text, or product copy"},
+      {"to": "z2o-core:humanizer", "when": "Removing AI writing patterns while preserving the voice dials"},
+      {"to": "z2o-uyum:reklam-iddialari", "when": "Checking customer-facing marketing claims before publishing"}
+    ],
+    "z2o-core:humanizer": [
+      {"to": "z2o-uyum:reklam-iddialari", "when": "Re-verifying claims if wording changed during humanization"},
+      {"to": "z2o-core:teslim-kontrolu", "when": "Running final QA before delivering a .docx, .pdf, or post batch"}
+    ],
+    "z2o-strateji:yonetim-danismani": [
+      {"to": "z2o-strateji:urun-yonetimi", "when": "Turning a validated strategic decision into MVP scope and PRD"},
+      {"to": "z2o-strateji:financial-model", "when": "Testing burn, runway, and unit economics behind the strategy"},
+      {"to": "z2o-strateji:scenario-planning", "when": "Stress-testing multiple moving variables simultaneously"}
+    ],
+    "z2o-strateji:urun-yonetimi": [
+      {"to": "z2o-tasarim:ui-ux-pro-max", "when": "Translating user flows and PRDs into UX specs and critiques"},
+      {"to": "z2o-strateji:ajan-tasarimi", "when": "Specifying an AI agent with tool permissions, guardrails, and evals"},
+      {"to": "z2o-pazarlama:pricing", "when": "Packaging features into tiers and value metrics"}
+    ],
+    "z2o-strateji:ajan-tasarimi": [
+      {"to": "z2o-uyum:eu-ai-act", "when": "Classifying EU AI Act risk tier and transparency obligations"},
+      {"to": "z2o-uyum:kvkk-gdpr", "when": "Checking training/runtime personal data and DPA controls"},
+      {"to": "z2o-operasyon:teknik-dokuman", "when": "Writing customer acceptance tests and integration guides"}
+    ],
+    "z2o-strateji:financial-model": [
+      {"to": "z2o-strateji:board-deck", "when": "Packaging financial projections into an investor deck or update"},
+      {"to": "z2o-pazarlama:pricing", "when": "Validating gross margin and payback across price tiers"},
+      {"to": "z2o-strateji:hibe-basvurusu", "when": "Converting R&D budget into TÜBİTAK/EIC eligible cost tables"}
+    ],
+    "z2o-pazarlama:marketing-strategy": [
+      {"to": "z2o-pazarlama:copywriting", "when": "Turning positioning and message house into page and campaign copy"},
+      {"to": "z2o-pazarlama:sosyal-medya", "when": "Converting content pillars into LinkedIn, Instagram, and TikTok calendars"},
+      {"to": "z2o-pazarlama:seo", "when": "Mapping topic clusters into technical SEO and AI search (GEO) briefs"}
+    ],
+    "z2o-pazarlama:copywriting": [
+      {"to": "z2o-uyum:reklam-iddialari", "when": "Screening headlines, percentages, and comparisons before launch"},
+      {"to": "z2o-core:humanizer", "when": "Polishing tone to sound natural in TR or EN"},
+      {"to": "z2o-pazarlama:page-cro", "when": "Testing hierarchy, forms, and conversion friction on web pages"}
+    ],
+    "z2o-pazarlama:sosyal-medya": [
+      {"to": "z2o-pazarlama:gorsel-video-uretimi", "when": "Creating Reels/TikTok storyboards and visual creative assets"},
+      {"to": "z2o-uyum:reklam-iddialari", "when": "Validating ad/social claims and AI-character disclosures before Postiz draft"},
+      {"to": "z2o-pazarlama:buyume-raporu", "when": "Comparing actual post reach and engagement against predictions"}
+    ],
+    "z2o-pazarlama:gorsel-video-uretimi": [
+      {"to": "z2o-uyum:reklam-iddialari", "when": "Auditing visual claims (before/after, AI personas, child assets)"},
+      {"to": "z2o-pazarlama:paid-ads", "when": "Deploying approved creative variants into paid acquisition test cells"},
+      {"to": "z2o-pazarlama:aso", "when": "Turning visual assets into App Store and Google Play screenshot sets"}
+    ],
+    "z2o-pazarlama:aso": [
+      {"to": "z2o-pazarlama:app-conversion", "when": "Improving post-install onboarding and paywall conversion"},
+      {"to": "z2o-pazarlama:paid-ads", "when": "Aligning Apple Ads campaigns and custom product pages"},
+      {"to": "z2o-uyum:reklam-iddialari", "when": "Checking store screenshots and claims before App Review"}
+    ],
+    "z2o-pazarlama:app-conversion": [
+      {"to": "z2o-pazarlama:buyume-deneyleri", "when": "Designing statistically valid onboarding or paywall A/B tests"},
+      {"to": "z2o-pazarlama:pricing", "when": "Adjusting subscription tiers, trial lengths, or annual discounts"},
+      {"to": "z2o-strateji:saas-metrics", "when": "Modeling LTV, churn, and cohort payback changes"}
+    ],
+    "z2o-pazarlama:seo": [
+      {"to": "z2o-pazarlama:icerik-uretimi", "when": "Turning SEO/GEO briefs into long-form articles and case studies"},
+      {"to": "z2o-pazarlama:page-cro", "when": "Improving conversion on high-traffic organic landing pages"},
+      {"to": "z2o-pazarlama:buyume-raporu", "when": "Tracking organic traffic and AI citation changes weekly"}
+    ],
+    "z2o-pazarlama:paid-ads": [
+      {"to": "z2o-uyum:reklam-iddialari", "when": "Verifying ad copy, discount reference prices, and comparative claims"},
+      {"to": "z2o-pazarlama:buyume-raporu", "when": "Reconciling ROAS, CPI, and attribution weekly"},
+      {"to": "z2o-pazarlama:page-cro", "when": "Fixing landing-page drop-off on paid clicks"}
+    ],
+    "z2o-satis:cold-outreach": [
+      {"to": "z2o-satis:discovery-call", "when": "Preparing a brief and discovery question plan for a booked reply"},
+      {"to": "z2o-uyum:kvkk-gdpr", "when": "Checking commercial email consent and B2B outreach privacy rules"}
+    ],
+    "z2o-satis:discovery-call": [
+      {"to": "z2o-satis:efor-kapsam", "when": "Turning customer requirements into a 3-point effort estimate"},
+      {"to": "z2o-satis:deal-strategy", "when": "Mapping stakeholders, MEDDPICC gaps, and close plan"},
+      {"to": "z2o-satis:proposal", "when": "Drafting a costed proposal or RFP response"}
+    ],
+    "z2o-satis:efor-kapsam": [
+      {"to": "z2o-satis:proposal", "when": "Embedding work packages, assumptions, and exclusions into the proposal"},
+      {"to": "z2o-pazarlama:pricing", "when": "Setting billing rates, margins, and discount guardrails"},
+      {"to": "z2o-uyum:sozlesme-hukuk", "when": "Aligning change-order clauses with scope boundaries"}
+    ],
+    "z2o-satis:proposal": [
+      {"to": "z2o-uyum:sozlesme-hukuk", "when": "Reviewing contract terms, SOW, and NDA before sending"},
+      {"to": "z2o-operasyon:teknik-dokuman", "when": "Drafting the acceptance test plan and delivery documentation"},
+      {"to": "z2o-core:teslim-kontrolu", "when": "Running --musteri QA and hakem-musteri Cross-Eye review"}
+    ],
+    "z2o-uyum:reklam-iddialari": [
+      {"to": "z2o-uyum:sektorel-regule-uyum", "when": "Claim touches medical devices (MDR), kids/EdTech, or e-commerce Omnibus rules"},
+      {"to": "z2o-uyum:eu-ai-act", "when": "Claim involves AI capability or synthetic persona disclosure"},
+      {"to": "z2o-core:teslim-kontrolu", "when": "Running final QA on revised marketing deliverables"}
+    ],
+    "z2o-uyum:sektorel-regule-uyum": [
+      {"to": "z2o-uyum:kvkk-gdpr", "when": "Mapping sensitive health or children's personal data controls"},
+      {"to": "z2o-uyum:reklam-iddialari", "when": "Rewriting product claims to stay inside regulated boundaries"},
+      {"to": "z2o-operasyon:teknik-dokuman", "when": "Documenting technical file, QMS/CAPA, or acceptance evidence"}
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "listing_budget_target": 9000,
+  "listing_budget_ceiling": 10000,
+  "plugins": {
+    "z2o-core": {
+      "required": true,
+      "role": "Core OS: onboarding, multi-tier Claude orchestra, brand voice, pre-delivery QA, humanizer, research, portable memory-graph, audits."
+    },
+    "z2o-pazarlama": {
+      "required": false,
+      "role": "Growth & marketing: positioning, copy, ASO, paywalls, CRO, pricing, email, paid ads, SEO/GEO, social, Reels/visuals, experiments, content, reporting."
+    },
+    "z2o-strateji": {
+      "required": false,
+      "role": "Strategy & product: 0-to-1 gates, C-suite advisory, PRDs/discovery, board decks, financial models, SaaS metrics, scenarios, competitive intel, AI agent specs, grants, data analysis."
+    },
+    "z2o-tasarim": {
+      "required": false,
+      "role": "Design: UI/UX intelligence, iOS HIG & accessibility, design systems, visual identity, document diagrams."
+    },
+    "z2o-satis": {
+      "required": false,
+      "role": "B2B sales: proposals & RFPs, effort/scope & hybrid pricing, discovery calls, MEDDPICC deals, cold outreach."
+    },
+    "z2o-uyum": {
+      "required": false,
+      "role": "Compliance & legal readiness: KVKK/GDPR, EU AI Act/ISO 42001, ISO 27001, SOC 2, contracts/NDAs, ad claims, regulated verticals (MedTech, EdTech, e-commerce)."
+    },
+    "z2o-operasyon": {
+      "required": false,
+      "role": "Operations & productivity: procurement/BOM/field ops, SOPs, incidents, customer technical docs, small-team HR, inbox/meetings, meeting pilot, agent desk."
+    }
+  },
+  "archetypes": {
+    "b2b-saas": {
+      "label": "B2B SaaS & Enterprise Software",
+      "keywords": ["saas", "b2b", "enterprise", "crm", "dashboard", "subscription", "arr", "mrr", "churn", "soc2", "iso", "api", "cloud", "workflow"],
+      "plugins": ["z2o-core", "z2o-strateji", "z2o-pazarlama", "z2o-satis", "z2o-uyum"],
+      "starter_skills": ["z2o-strateji:yonetim-danismani", "z2o-strateji:urun-yonetimi", "z2o-pazarlama:pricing", "z2o-satis:proposal", "z2o-uyum:sozlesme-hukuk"],
+      "default_journey": "b2b-deal-to-delivery",
+      "must_haves": ["z2o-core:teslim-kontrolu", "z2o-uyum:sozlesme-hukuk", "z2o-uyum:kvkk-gdpr", "z2o-uyum:soc2"]
+    },
+    "mobile-subscription": {
+      "label": "Mobile Consumer & Subscription App",
+      "keywords": ["ios", "android", "mobile", "mobil", "app store", "google play", "aso", "paywall", "revenuecat", "superwall", "abonelik", "trial", "fitness", "wellness", "yoga"],
+      "plugins": ["z2o-core", "z2o-pazarlama", "z2o-strateji", "z2o-tasarim", "z2o-uyum"],
+      "starter_skills": ["z2o-pazarlama:aso", "z2o-pazarlama:app-conversion", "z2o-pazarlama:buyume-deneyleri", "z2o-tasarim:ui-ux-pro-max", "z2o-uyum:reklam-iddialari"],
+      "default_journey": "mobile-subscription-loop",
+      "must_haves": ["z2o-core:teslim-kontrolu", "z2o-uyum:reklam-iddialari", "z2o-uyum:kvkk-gdpr"]
+    },
+    "creator-media-growth": {
+      "label": "Content, Social & Growth Marketing",
+      "keywords": ["instagram", "reels", "tiktok", "linkedin", "youtube", "newsletter", "bulten", "icerik", "content", "social", "sosyal medya", "seo", "geo", "growth", "buyume", "postiz", "reklam", "ads"],
+      "plugins": ["z2o-core", "z2o-pazarlama", "z2o-tasarim", "z2o-uyum"],
+      "starter_skills": ["z2o-pazarlama:marketing-strategy", "z2o-pazarlama:sosyal-medya", "z2o-pazarlama:gorsel-video-uretimi", "z2o-pazarlama:seo", "z2o-uyum:reklam-iddialari"],
+      "default_journey": "content-growth-flywheel",
+      "must_haves": ["z2o-core:marka-sesi", "z2o-core:humanizer", "z2o-uyum:reklam-iddialari", "z2o-core:teslim-kontrolu"]
+    },
+    "agency-consulting": {
+      "label": "B2B Agency, Consulting & Custom Delivery",
+      "keywords": ["ajans", "agency", "danismanlik", "consulting", "rfp", "rfq", "teklif", "proposal", "sow", "wbs", "efor", "adam-ay", "musteri", "delivery", "retainer"],
+      "plugins": ["z2o-core", "z2o-satis", "z2o-operasyon", "z2o-uyum", "z2o-strateji"],
+      "starter_skills": ["z2o-satis:discovery-call", "z2o-satis:efor-kapsam", "z2o-satis:proposal", "z2o-operasyon:teknik-dokuman", "z2o-uyum:sozlesme-hukuk"],
+      "default_journey": "b2b-deal-to-delivery",
+      "must_haves": ["z2o-core:teslim-kontrolu", "z2o-satis:efor-kapsam", "z2o-uyum:sozlesme-hukuk"]
+    },
+    "ai-agent-product": {
+      "label": "AI Product & Autonomous Agent Venture",
+      "keywords": ["ai", "yapay zeka", "llm", "agent", "ajan", "rag", "guardrail", "eval", "ai act", "iso 42001", "copilot", "automation", "otomasyon"],
+      "plugins": ["z2o-core", "z2o-strateji", "z2o-uyum", "z2o-pazarlama", "z2o-operasyon"],
+      "starter_skills": ["z2o-strateji:ajan-tasarimi", "z2o-uyum:eu-ai-act", "z2o-strateji:urun-yonetimi", "z2o-operasyon:teknik-dokuman", "z2o-uyum:kvkk-gdpr"],
+      "default_journey": "regulated-ai-launch",
+      "must_haves": ["z2o-strateji:ajan-tasarimi", "z2o-uyum:eu-ai-act", "z2o-uyum:kvkk-gdpr", "z2o-core:teslim-kontrolu"]
+    },
+    "regulated-medtech": {
+      "label": "MedTech, HealthTech, Cosmetics & Clinical",
+      "keywords": ["medtech", "healthtech", "saglik", "tibbi", "mdr", "iso 13485", "fda", "qms", "capa", "clinic", "klinik", "dermatoloji", "kozmetik", "cosmetic", "skin", "cilt", "wellness"],
+      "plugins": ["z2o-core", "z2o-uyum", "z2o-strateji", "z2o-pazarlama", "z2o-operasyon"],
+      "starter_skills": ["z2o-uyum:sektorel-regule-uyum", "z2o-uyum:reklam-iddialari", "z2o-uyum:kvkk-gdpr", "z2o-uyum:eu-ai-act", "z2o-operasyon:teknik-dokuman"],
+      "default_journey": "regulated-ai-launch",
+      "must_haves": ["z2o-uyum:sektorel-regule-uyum", "z2o-uyum:reklam-iddialari", "z2o-uyum:kvkk-gdpr", "z2o-core:teslim-kontrolu"]
+    },
+    "edtech-family": {
+      "label": "EdTech, Schools & Child-Directed Products",
+      "keywords": ["edtech", "egitim", "okul", "school", "cocuk", "child", "kids", "ebeveyn", "parent", "coppa", "gdpr-k", "aadc", "ferpa", "ogrenme", "curriculum"],
+      "plugins": ["z2o-core", "z2o-uyum", "z2o-pazarlama", "z2o-strateji", "z2o-tasarim"],
+      "starter_skills": ["z2o-uyum:sektorel-regule-uyum", "z2o-uyum:reklam-iddialari", "z2o-uyum:kvkk-gdpr", "z2o-strateji:urun-yonetimi", "z2o-pazarlama:aso"],
+      "default_journey": "regulated-ai-launch",
+      "must_haves": ["z2o-uyum:sektorel-regule-uyum", "z2o-uyum:reklam-iddialari", "z2o-uyum:kvkk-gdpr"]
+    },
+    "ecommerce-dtc": {
+      "label": "E-Commerce, DTC & Marketplace Commerce",
+      "keywords": ["ecommerce", "e-ticaret", "shopify", "dtc", "marketplace", "pazaryeri", "trendyol", "amazon", "magaza", "sepet", "checkout", "indirim", "omnibus", "6502"],
+      "plugins": ["z2o-core", "z2o-pazarlama", "z2o-uyum", "z2o-operasyon", "z2o-tasarim"],
+      "starter_skills": ["z2o-pazarlama:page-cro", "z2o-pazarlama:paid-ads", "z2o-pazarlama:email-sequence", "z2o-uyum:sektorel-regule-uyum", "z2o-uyum:reklam-iddialari"],
+      "default_journey": "content-growth-flywheel",
+      "must_haves": ["z2o-uyum:sektorel-regule-uyum", "z2o-uyum:reklam-iddialari", "z2o-core:teslim-kontrolu"]
+    },
+    "hardware-edge-ai": {
+      "label": "Hardware, IoT, Camera & Edge-AI Systems",
+      "keywords": ["hardware", "donanim", "iot", "edge", "kamera", "camera", "sensor", "bom", "moq", "tedarik", "fabrika", "rma", "saha", "field", "kiosk", "fleet"],
+      "plugins": ["z2o-core", "z2o-operasyon", "z2o-satis", "z2o-strateji", "z2o-uyum"],
+      "starter_skills": ["z2o-operasyon:operasyon", "z2o-satis:efor-kapsam", "z2o-satis:proposal", "z2o-operasyon:teknik-dokuman", "z2o-uyum:kvkk-gdpr"],
+      "default_journey": "hardware-pilot-to-rollout",
+      "must_haves": ["z2o-operasyon:operasyon", "z2o-satis:efor-kapsam", "z2o-operasyon:teknik-dokuman", "z2o-uyum:sozlesme-hukuk"]
+    },
+    "grant-deep-tech": {
+      "label": "Deep-Tech, R&D Grants & Fundraising",
+      "keywords": ["hibe", "grant", "tubitak", "eic", "horizon", "eurostars", "kosgeb", "yatirim", "yatirimci", "fundraising", "seed", "series a", "board", "data room", "patent", "ar-ge"],
+      "plugins": ["z2o-core", "z2o-strateji", "z2o-tasarim", "z2o-uyum"],
+      "starter_skills": ["z2o-strateji:hibe-basvurusu", "z2o-strateji:board-deck", "z2o-strateji:financial-model", "z2o-core:arastirma", "z2o-tasarim:diyagram"],
+      "default_journey": "grant-and-investor-pack",
+      "must_haves": ["z2o-core:teslim-kontrolu", "z2o-core:arastirma", "z2o-strateji:financial-model"]
+    }
+  },
+  "stages": {
+    "idea": {
+      "z2o_phase": "F0-F1",
+      "focus": "Kill criteria, founder interrogation, market sizing, and cheapest validation experiment before committing resources.",
+      "recommended_skills": ["z2o-strateji:yonetim-danismani", "z2o-core:arastirma", "z2o-strateji:urun-yonetimi"]
+    },
+    "mvp": {
+      "z2o_phase": "F2-F5",
+      "focus": "MVP scope, pricing architecture, brand voice, compliance triage, and first customer pilot or launch assets.",
+      "recommended_skills": ["z2o-strateji:urun-yonetimi", "z2o-pazarlama:pricing", "z2o-core:marka-sesi", "z2o-pazarlama:copywriting"]
+    },
+    "growth": {
+      "z2o_phase": "F6-F8",
+      "focus": "Repeatable acquisition flywheel (content, Reels, SEO/GEO, paid ads, ASO/CRO), claims QA, weekly growth reports, and A/B experiments.",
+      "recommended_skills": ["z2o-pazarlama:marketing-strategy", "z2o-pazarlama:sosyal-medya", "z2o-pazarlama:buyume-raporu", "z2o-pazarlama:buyume-deneyleri"]
+    },
+    "scale": {
+      "z2o_phase": "F9",
+      "focus": "Board readiness, enterprise compliance (ISO 27001/SOC 2), partnerships/channel economics, SOPs, and hiring loops.",
+      "recommended_skills": ["z2o-strateji:board-deck", "z2o-satis:deal-strategy", "z2o-operasyon:operasyon", "z2o-operasyon:insan-kaynaklari"]
+    }
+  }
+}

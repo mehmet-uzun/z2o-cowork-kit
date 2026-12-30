@@ -1,0 +1,28 @@
+Zero-to-One Cowork Kit (z2o-cowork-kit)
+Copyright 2026 Mehmet Uzun and Zero to One Contributors
+
+This product includes software developed by Mehmet Uzun and the
+Zero to One Contributors.
+
+Core Scope (Apache License, Version 2.0)
+----------------------------------------
+The Zero-to-One Cowork Kit operating system layer (`tools/`, `catalog/`,
+`tests/`, `.claude-plugin/marketplace.json`), original `z2o-*` hub skills,
+agents, commands, overlays, templates, and documentation are licensed under
+the Apache License, Version 2.0 (see `LICENSE`).
+
+Trademarks
+----------
+Per Section 6 of the Apache License, Version 2.0, this license does not
+grant permission to use the trade names, trademarks, service marks, or
+product names "Zero-to-One Cowork Kit" or "Z2O", except as required for
+reasonable and customary use in describing the origin of the Work and
+reproducing the content of this NOTICE file.
+
+Third-Party & Upstream Skill Attribution
+----------------------------------------
+Adapted skills, references, and helper scripts under `plugins/` originate
+from open-source upstream projects pinned in `tools/sources.json`. Full
+per-repository copyright, version pins, and license texts (MIT and
+Apache-2.0) are maintained in `THIRD_PARTY_NOTICES.md` and verified on
+every build (`python3 tools/build.py --check-notices`).

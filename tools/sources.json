@@ -1,0 +1,293 @@
+{
+  "_note": "Pinned upstream sources for upstream-derived skills and references. Update only through a deliberate refresh (see katalog-tazeleme skill) and record the change in CHANGELOG.md. catalog_code uses the v6 catalog codes (.z2o-cowork/knowledge/ai-repo-katalogu/katalog_v6.json).",
+  "marketingskills": {
+    "repo": "https://github.com/coreyhaines31/marketingskills",
+    "ref": "v2.14.63",
+    "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+    "date": "2026-12-14",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 Corey Haines",
+    "catalog_code": "A1-19"
+  },
+  "claude-skills": {
+    "repo": "https://github.com/alirezarezvani/claude-skills",
+    "ref": "v2.14.20",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "date": "2026-12-03",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 Alireza Rezvani",
+    "catalog_code": "A1-10"
+  },
+  "ui-ux-pro-max-skill": {
+    "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "ref": "main after v2.15.0",
+    "commit": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1",
+    "date": "2026-12-15",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2024 Next Level Builder",
+    "catalog_code": "A1-31"
+  },
+  "agency-agents": {
+    "repo": "https://github.com/msitarzewski/agency-agents",
+    "ref": "main (no release tags)",
+    "commit": "765be42358100bf89d2faa567668a94c602f9a26",
+    "date": "2026-09-29",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 AgentLand Contributors",
+    "catalog_code": "A1-29"
+  },
+  "knowledge-work-plugins": {
+    "repo": "https://github.com/anthropics/knowledge-work-plugins",
+    "ref": "main",
+    "commit": "da38ec1ee89d41e5380e652a97382695003396e7",
+    "date": "2026-09-24",
+    "license": "Apache-2.0 (partner-built brand-voice: MIT, Tribe AI; partner-built slack: MIT, Slack Technologies)",
+    "copyright": "Anthropic and the partner authors named per folder",
+    "catalog_code": null
+  },
+  "humanizer": {
+    "repo": "https://github.com/blader/humanizer",
+    "ref": "v3.1.0",
+    "commit": "225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8",
+    "date": "2026-09-27",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 Siqi Chen",
+    "catalog_code": "A1-15",
+    "hold": "Bilinçli olarak v3.1.0'da sabit (the user kararı 15.12.2026): v4.0.0 ve sonrası metne kaynakta olmayan ayrıntı ekleyebiliyor; uydurma bilgi yasağıyla çelişir."
+  },
+  "avoid-ai-writing": {
+    "repo": "https://github.com/conorbronsdon/avoid-ai-writing",
+    "ref": "v3.42.0",
+    "commit": "1ae1baaeae5bb53f097d2831562f8612bda01bd8",
+    "date": "2026-12-13",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Conor Bronsdon",
+    "catalog_code": "A1-05"
+  },
+  "claude-ads": {
+    "repo": "https://github.com/AgriciDaniel/claude-ads",
+    "ref": "main",
+    "commit": "ac21644933910419529bcf81efb95a9ca71edf81",
+    "date": "2026-09-11",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 agricidaniel",
+    "catalog_code": "A1-08"
+  },
+  "claude-seo": {
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "ref": "v3.0.0",
+    "commit": "e878b34556f4938158c740868e9eb93a08ccff88",
+    "date": "2026-12-14",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 agricidaniel",
+    "catalog_code": "A1-11"
+  },
+  "diagram-design": {
+    "repo": "https://github.com/cathrynlavery/diagram-design",
+    "ref": "main",
+    "commit": "d1376371965f513d99cc9ec388835d255c5c88d5",
+    "date": "2026-10-06",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 Cathryn Lavery",
+    "catalog_code": "A1-14"
+  },
+  "taste-skill": {
+    "repo": "https://github.com/Leonxlnx/taste-skill",
+    "ref": "main",
+    "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+    "date": "2026-09-26",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Leonxlnx",
+    "catalog_code": "A1-28",
+    "hold": "Bilinçli olarak sabit (the user kararı 15.12.2026): kitin kullandığı brandkit, imagegen-frontend-mobile ve imagegen-frontend-web 19.10.2026'da upstream'den kaldırıldı (825e306); kitte donmuş içerik olarak kalır."
+  },
+  "mattpocock-skills": {
+    "repo": "https://github.com/mattpocock/skills",
+    "ref": "v1.3.2",
+    "commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+    "date": "2026-10-29",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Matt Pocock",
+    "catalog_code": "A1-26"
+  },
+  "makerskills": {
+    "repo": "https://github.com/coreyhaines31/makerskills",
+    "ref": "main",
+    "commit": "1868b816090246ced9be9ef3556726c4dc94877c",
+    "date": "2026-09-04",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Corey Haines",
+    "catalog_code": "A1-18"
+  },
+  "ai-marketing-skills": {
+    "repo": "https://github.com/ericosiu/ai-marketing-skills",
+    "ref": "main",
+    "commit": "8088e1a167804d5615f6e982f62e5b4b6ff8f2f1",
+    "date": "2026-09-22",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Single Grain",
+    "catalog_code": "A1-01"
+  },
+  "sepia": {
+    "repo": "https://github.com/Nanako0129/sepia",
+    "ref": "v0.12.3",
+    "commit": "d6cc9cbe9f9302552e6b4627756c7a9eb55affd1",
+    "date": "2026-10-06",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Nanako Tsai",
+    "catalog_code": "A1-25"
+  },
+  "unlazy": {
+    "repo": "https://github.com/Leonxlnx/unlazy",
+    "ref": "main (2.1.0 unreleased, no tags)",
+    "commit": "16671491f6679ad9378f52604d3bc2415b4120c7",
+    "date": "2026-09-03",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Leonxlnx",
+    "catalog_code": "A1-32"
+  },
+  "scientific-agent-skills": {
+    "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "ref": "main after v2.72.0",
+    "commit": "92ace75ac21efe19a620434e0ca4e356081fe807",
+    "date": "2026-10-05",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 K-Dense Inc.",
+    "catalog_code": "A1-23"
+  },
+  "founders-edge-toolkit": {
+    "repo": "https://github.com/Founders-Edge/toolkit",
+    "ref": "main",
+    "commit": "f1b8711d5cde51cb88c904ec049ccee85d529f67",
+    "date": "2026-07-28",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 FoundersEdge",
+    "catalog_code": null
+  },
+  "claude-for-legal": {
+    "repo": "https://github.com/anthropics/claude-for-legal",
+    "ref": "main",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "date": "2026-07-23",
+    "license": "Apache-2.0",
+    "copyright": "Anthropic (no NOTICE file)",
+    "catalog_code": null
+  },
+  "cog-second-brain": {
+    "repo": "https://github.com/huytieu/COG-second-brain",
+    "ref": "main",
+    "commit": "4cdb6015dc6eb66f74bac513856ff6446ecb5d1b",
+    "date": "2026-09-28",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 Huy Tieu",
+    "catalog_code": "A3-06"
+  },
+  "claudex-loop": {
+    "repo": "https://github.com/chaseai-yt/claudex-loop",
+    "ref": "main",
+    "commit": "8cf5e2c1771c5151d90c12642391d0ba8fa71b0e",
+    "date": "2026-09-06",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Chase AI",
+    "catalog_code": "A2-06"
+  },
+  "financial-services-plugins": {
+    "repo": "https://github.com/anthropics/financial-services-plugins",
+    "ref": "main",
+    "commit": "574ed3624aebd0418c7e96cd101262f30210ab26",
+    "date": "2026-09-21",
+    "license": "Apache-2.0",
+    "copyright": "Anthropic (no NOTICE file)",
+    "catalog_code": null
+  },
+  "aso-skills": {
+    "repo": "https://github.com/Eronred/aso-skills",
+    "ref": "main",
+    "commit": "8de1ee18d8971723ac49320f01c574b8972ed1a5",
+    "date": "2026-09-27",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Erencan",
+    "catalog_code": null
+  },
+  "notfair-plugin": {
+    "repo": "https://github.com/nowork-studio/notfair-plugin",
+    "ref": "main",
+    "commit": "5094263b522165647789e9594406bb3ce096c5fe",
+    "date": "2026-09-25",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Toprank Contributors",
+    "catalog_code": "A1-21"
+  },
+  "pm-skills": {
+    "repo": "https://github.com/phuryn/pm-skills",
+    "ref": "main",
+    "commit": "8607e3b077817f89bf4a9b623246219734ac3be0",
+    "date": "2026-09-14",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Pawel Huryn",
+    "catalog_code": null
+  },
+  "gstack": {
+    "repo": "https://github.com/garrytan/gstack",
+    "ref": "main",
+    "commit": "96764e80a641e28141ec8297223768029f5bf483",
+    "date": "2026-09-29",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Garry Tan",
+    "catalog_code": "A2-09"
+  },
+  "second-brain-os": {
+    "repo": "https://github.com/undefined-ui/second-brain-os",
+    "ref": "main",
+    "commit": "d6861ccde4c483afa8c4805373ee447f1e87b33c",
+    "date": "2026-09-29",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 (no holder named in LICENSE)",
+    "catalog_code": "A3-02"
+  },
+  "turkce-humanizer-rizgarozan": {
+    "repo": "https://github.com/RizgarOzan/turkce-humanizer",
+    "ref": "main",
+    "commit": "fbdca89ed89026b3cffc0ec89ef0d9677db31dc3",
+    "date": "2026-09-14",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Rızgar Ozan",
+    "catalog_code": null
+  },
+  "insanca": {
+    "repo": "https://github.com/tahiryildiz/insanca",
+    "ref": "main",
+    "commit": "77f6b56c61719f6fe3b413012a70d90ea69e9b9f",
+    "date": "2026-07-27",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Tahir Yıldız",
+    "catalog_code": null
+  },
+  "turkish-humanify": {
+    "repo": "https://github.com/durmazoguzhan/turkish-humanify",
+    "ref": "master",
+    "commit": "debe15f8bc824386d94761e526f87a9a8505b50e",
+    "date": "2026-09-04",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Oguzhan Durmaz",
+    "catalog_code": null
+  },
+  "turkce-humanizer-bushrabeg": {
+    "repo": "https://github.com/bushrabeg/turkce-humanizer",
+    "ref": "main",
+    "commit": "65a1a4107029ed5b5a72bc226f4937d236214484",
+    "date": "2026-08-23",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 bushrabeg",
+    "catalog_code": null
+  },
+  "hermes-agent": {
+    "repo": "https://github.com/NousResearch/hermes-agent",
+    "ref": "main",
+    "commit": "6ec05205a943cf813bd56c3c79d64bcf922dac67",
+    "date": "2026-09-30",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 Nous Research",
+    "catalog_code": null
+  }
+}

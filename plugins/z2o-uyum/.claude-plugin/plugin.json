@@ -1,0 +1,20 @@
+{
+  "name": "z2o-uyum",
+  "version": "1.0.0",
+  "description": "Uyum ve hukuk: KVKK ve GDPR (DPA incelemesi, PIA), AB Yapay Zeka Yasası (kullanım triyajı), ISO 27001, SOC 2, sözleşme ve NDA incelemesi, reklam ve pazarlama iddiası kontrolü (TR ve AB). Hukuki görüş yerine geçmez.",
+  "author": {
+    "name": "Zero to One Contributors"
+  },
+  "keywords": [
+    "compliance",
+    "kvkk",
+    "gdpr",
+    "ai-act",
+    "iso27001",
+    "soc2",
+    "advertising",
+    "dpa",
+    "ai-governance"
+  ],
+  "license": "Apache-2.0"
+}

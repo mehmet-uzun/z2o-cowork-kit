@@ -1,0 +1,15 @@
+{
+  "name": "z2o-satis",
+  "version": "1.0.0",
+  "description": "B2B satış: teklif ve RFP/RFQ yanıtı, efor tahmini ve kapsam değişikliği, görüşme hazırlığı ve özeti, anlaşma stratejisi ve iş ortaklıkları, soğuk erişim ve gelen talep yanıtı.",
+  "author": {
+    "name": "Zero to One Contributors"
+  },
+  "keywords": [
+    "sales",
+    "proposal",
+    "b2b",
+    "outreach"
+  ],
+  "license": "Apache-2.0"
+}

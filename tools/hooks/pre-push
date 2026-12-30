@@ -1,0 +1,6 @@
+#!/bin/sh
+# Fast freshness checks first (<0.3s), then strict portable leak scan.
+root="$(git rev-parse --show-toplevel)"
+python3 "$root/tools/build.py" --strict-budget 9000 --check-notices --check-readme || exit 1
+python3 "$root/tools/leak_guard.py" --all --strict-portable || exit 1
+exec python3 "$root/tools/leak_guard.py" --pre-push --strict-portable

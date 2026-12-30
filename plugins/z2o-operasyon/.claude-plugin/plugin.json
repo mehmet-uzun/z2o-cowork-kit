@@ -1,0 +1,19 @@
+{
+  "name": "z2o-operasyon",
+  "version": "1.0.0",
+  "description": "Operasyon, insan kaynakları ve verimlilik: tedarikçi ve süreç yönetimi, olay akışı, müşteriye giden teknik doküman ve kabul testi, destek yanıtları, işe alım ve performans, gelen kutusu ve toplantılar; toplantı pilotu (sabah brifleri, toplantı sonrası takip) ve Asana üzerinden ajan masası.",
+  "author": {
+    "name": "Zero to One Contributors"
+  },
+  "keywords": [
+    "operations",
+    "procurement",
+    "hr",
+    "productivity",
+    "support",
+    "meetings",
+    "agents",
+    "commands"
+  ],
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,16 @@
+name: leak-guard
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  leak-guard:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+      - name: Strict portable leak guard
+        run: python tools/leak_guard.py --all --strict-portable

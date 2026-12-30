@@ -1,0 +1,18 @@
+{
+  "name": "z2o-core",
+  "version": "1.0.0",
+  "description": "kullanıcının çekirdek iş akışları: Opus-class orchestrator orkestra modu (keşifçi ve uygulayıcı ajanları), marka sesi kartları, kabul defteri ve teslim kontrolü, kalite denetçisi, görsel denetçi, iddia doğrulayıcı ve Çapraz Göz hakem ajanları, humanizer, kaynaklı araştırma ve kaynak defteri, memory-graph kaydı, kaynak işleme (wiki besle) ve bakımı, haftalık retro, aylık sistem denetimi ve katalog tazeleme.",
+  "author": {
+    "name": "Zero to One Contributors"
+  },
+  "keywords": [
+    "core",
+    "memory-graph",
+    "qa",
+    "brand-voice",
+    "maintenance",
+    "agents",
+    "commands"
+  ],
+  "license": "Apache-2.0"
+}
